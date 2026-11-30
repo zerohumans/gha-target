@@ -1,0 +1,8 @@
+name: dispatch-target
+on:
+  workflow_dispatch:
+jobs:
+  x:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo CROSS_ACCOUNT_DISPATCH
